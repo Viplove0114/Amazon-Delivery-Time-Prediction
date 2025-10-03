@@ -1,0 +1,14 @@
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+category_encoders
+catboost
+xgboost
+dill
+streamlit
+feature_engine
+Flask
+flask_cors
+# -e .
